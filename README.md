@@ -1,41 +1,43 @@
 <img align="center" alt="My favourite character!" width="1200" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDdiYjk5ZjZlODI3ZDliMTFmNGU5YzEwNmViYWE0ZDI2MzQ0MWJiNiZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/42y2iz4jTKtk2jymfF/giphy.gif">
 
 <h1 align="center">Hey 👋, I'm Ícaro!</h1>
-<h3 align="center">A data scientist with a passion for code efficiency and multiprocessing</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=icaror&label=Profile%20views&color=0e75b6&style=flat" alt="icaror" /> </p>
+<h3 align="center">AI engineer building LLM agents, data pipelines and the infra that runs them</h3>
 
 - 🔭 I’m currently working on **a Tormenta 20 helper!** Available at [exegetadearton.com.br](https://exegetadearton.com.br/)
 
-- 🌱 I’m currently learning **Javascript**
+- 💼 By day I'm at [Marble](https://marblecognition.com/), shipping AI agents and data pipelines in Python and TypeScript on AWS (Terraform all the way down)
 
-- 🧊 I also love everything about Minecraft!
+- 🤖 Before that: LLM agents for sales and customer service (6x sales capacity), text-to-SQL and WhatsApp chatbots, and ELT pipelines for state tax auditors (40% faster invoice processing)
 
-<h3 align="left">Connect with me:</h3>
+- 🎓 CS at UFPB, advisor at [TAIL](https://tail-tech.com/) and co-founder of [Trilha](https://www.otrilha.com/)
+
+- 🧊 I also love everything about Minecraft and tabletop RPGs!
+
+### 🛠️ Stack
+
 <p align="left">
-<a href="https://www.linkedin.com/in/icaro-mori-983608210/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ícaro mori" height="30" width="40" /></a> <a href="https://discord.com/users/303689865201975298" target="blank"><img align="center" src="https://www.svgrepo.com/show/353655/discord-icon.svg" alt="ícaro mori" height="30" width="40" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Creact%2Cgo%2Cc%2Cpostgres%2Cdocker%2Ckubernetes%2Caws%2Cterraform%2Ckafka%2Cpytorch%2Ctensorflow%2Castro%2Clinux&theme=dark&perline=15">
+    <img alt="Python, TypeScript, React, Go, C, PostgreSQL, Docker, Kubernetes, AWS, Terraform, Kafka, PyTorch, TensorFlow, Astro, Linux" src="https://skillicons.dev/icons?i=py,ts,react,go,c,postgres,docker,kubernetes,aws,terraform,kafka,pytorch,tensorflow,astro,linux&theme=light&perline=15">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-<a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> 
-<a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> </p> 
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> 
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
+Also: LLMs & agents (Claude, MCP), Airflow, Spark, Airbyte.
 
-<p align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img src="https://github-readme-stats.vercel.app/api?username=icaror&count_private=true&show_icons=true&theme=dracula&PAT_1" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=icaror&theme=dracula&PAT_1" />
-</a>
+### 📌 Open source
+
+- [ibge-brasil-2022](https://github.com/IcaroR/ibge-brasil-2022): toolset to rebuild the spatial data of the Brazil 2022 census
+- [airflow-base-image](https://github.com/IcaroR/airflow-base-image): up-to-date Apache Airflow image plus a PostgreSQL dev setup
+### 📈 Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=IcaroR&theme=github-dark-blue&hide_border=true">
+  <img alt="Ícaro's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=IcaroR&theme=default&hide_border=true">
+</picture>
+
+### 🤝 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/icaro-mori-983608210/" target="_blank"><img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" height="40"></a>
+  <a href="https://discord.com/users/303689865201975298" target="_blank"><img alt="Discord" src="https://skillicons.dev/icons?i=discord" height="40"></a>
 </p>
